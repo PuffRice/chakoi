@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --bg-cream: #fbf7f0;
+  --bg-surface: #ffffff;
+  --border-warm: #e6dac8;
+  --tea-green: #14532d;
+  --tea-green-hover: #166534;
+  --chai-amber: #b45309;
+  --ink-dark: #1f2421;
+  --ink-muted: #5b635e;
+}
+
+html,
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-dark);
+  font-family: var(--font-sans-bn), var(--font-sans-en), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-bangla {
+  font-family: var(--font-sans-bn), var(--font-sans-en), sans-serif;
+}
+
+/* Keep Leaflet controls neatly below sticky header */
+.leaflet-container {
+  z-index: 10;
+  font-family: inherit;
+}
+
+.chakoi-pin {
+  background: transparent;
+  border: none;
+}
+
+.chakoi-pin-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: #14532d;
+  color: #fff;
+  border: 3px solid #fbf7f0;
+  box-shadow: 0 4px 12px rgba(20, 83, 45, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: transform 0.15s ease;
+}
+
+.chakoi-pin-dot:hover {
+  transform: scale(1.12);
+  background: #b45309;
+}
